@@ -1,12 +1,738 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>電子部品カタログ案内 | 非公式</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><header><div class="wrap bar"><a href="./" class="brand">部品カタログ案内</a><span class="tag">非公式・閲覧専用</span></div></header>
-<main class="wrap">
-<section class="hero"><div class="eyebrow">CATALOG GUIDE</div><h1>秋月電子の部品を探す</h1><p>公式カタログのジャンルと掲載商品の一部を、探しやすくまとめた非公式の案内ページです。購入・在庫確認は秋月電子通商の公式サイトで行ってください。</p>
-<a class="primary" href="https://akizukidenshi.com/catalog/r/">公式の全ジャンル一覧 ↗</a></section>
-<section aria-labelledby="snapshot"><h2 id="snapshot">価格帯の目安 <small>2026年12月19日の集計</small></h2><dl class="stats"><div><dt>通販掲載数</dt><dd>13,082<small> 点</small></dd></div><div><dt>掲載価格の中央値</dt><dd>200<small> 円</small></dd></div><div><dt>1,000円未満</dt><dd>75.6<small> %</small></dd></div></dl><p class="note">通販全体の集計であり、このページで検索できる件数や、現在の在庫数ではありません。</p></section>
-<section aria-labelledby="cat-title"><h2 id="cat-title">カテゴリーから探す</h2><ul class="cats" id="cats"></ul><noscript><a href="https://akizukidenshi.com/catalog/r/">公式の全ジャンル一覧</a></noscript></section>
-<section aria-labelledby="goods-title"><h2 id="goods-title">掲載商品の例</h2><p>商品名・型番・販売コードで検索。参考価格は税込で、在庫・価格は公式が最新です。</p>
-<div class="tools"><label>商品名・型番・販売コード<input type="search" id="q" placeholder="例：Arduino、131501" autocomplete="off"></label><label>並べ替え<select id="sort"><option value="default">掲載順</option><option value="asc">価格：安い順</option><option value="desc">価格：高い順</option></select></label></div>
-<p id="count" role="status"></p><ul class="goods" id="goods"></ul><a class="secondary" id="official-search" href="https://akizukidenshi.com/catalog/goods/search.aspx">公式で全商品を検索 ↗</a></section>
-<section class="support" aria-labelledby="help"><h2 id="help">送料・受取・カタログPDF</h2><p>公式通販は商品小計11,000円以上で送料無料。秋葉原店・八潮店の店舗受取は配送料と手数料がかかりません。</p><div class="refs"><a href="https://akizukidenshi.com/catalog/pages/buy.aspx">通販の注文方法 ↗</a><a href="https://akizukidenshi.com/catalog/pages/store_receive.aspx">店舗受取 ↗</a><a href="https://akizukidenshi.com/catalog/pages/koukoku.aspx">カタログPDF ↗</a><a href="https://akizukidenshi.com/catalog/e/etragi">参照商品一覧 ↗</a></div></section>
-</main><footer class="wrap">秋月電子通商の公式サイトではありません。商品画像・ログイン・カート・決済・利用者データの収集はありません。</footer></body></html>
+<!DOCTYPE html>
+<html data-browse-mode="P" lang="ja" class=" no-cssgridlegacy cssgrid"><div aria-hidden="true" style="color-scheme: initial; forced-color-adjust: initial; math-depth: initial; position-anchor: initial; text-size-adjust: initial; appearance: initial; color: initial; font: initial; font-palette: initial; font-synthesis: initial; position-area: initial; text-orientation: initial; text-rendering: initial; text-spacing-trim: initial; -webkit-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientation: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: initial; accent-color: initial; place-content: initial; place-items: initial; place-self: initial; alignment-baseline: initial; anchor-name: initial; anchor-scope: initial; animation-composition: initial; animation: initial; animation-trigger: initial; app-region: initial; aspect-ratio: initial; backdrop-filter: initial; backface-visibility: initial; background: initial; background-blend-mode: initial; baseline-shift: initial; baseline-source: initial; block-size: initial; border-block: initial; border: initial; border-radius: initial; border-collapse: initial; border-end-end-radius: initial; border-end-start-radius: initial; border-inline: initial; border-shape: initial; border-start-end-radius: initial; border-start-start-radius: initial; box-decoration-break: initial; box-shadow: initial; box-sizing: initial; break-after: initial; break-before: initial; break-inside: initial; buffered-rendering: initial; caption-side: initial; caret-animation: initial; caret-color: initial; caret-shape: initial; clear: initial; clip: initial; clip-path: initial; clip-rule: initial; color-interpolation: initial; color-interpolation-filters: initial; color-rendering: initial; columns: initial; column-fill: initial; gap: initial; rule-break: initial; rule: initial; rule-inset: initial; rule-visibility-items: initial; column-span: initial; contain: initial; contain-intrinsic-block-size: initial; contain-intrinsic-size: initial; contain-intrinsic-inline-size: initial; container: initial; content: initial; content-visibility: initial; corner-shape: initial; corner-block-end-shape: initial; corner-block-start-shape: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; cursor: initial; cx: initial; cy: initial; d: initial; display: initial; dominant-baseline: initial; dynamic-range-limit: initial; empty-cells: initial; field-sizing: initial; fill: initial; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initial; flex-flow: initial; flex-line-count: initial; float: initial; flood-color: initial; flood-opacity: initial; frame-sizing: initial; grid: initial; grid-area: initial; height: initial; hyphenate-character: initial; hyphenate-limit-chars: initial; hyphens: initial; image-orientation: initial; image-rendering: initial; initial-letter: initial; inline-size: initial; inset-block: initial; inset-inline: initial; interactivity: initial; interest-delay: initial; interpolate-size: initial; isolation: initial; letter-spacing: initial; lighting-color: initial; line-break: initial; list-style: initial; margin-block: initial; margin: initial; margin-inline: initial; margin-trim: initial; marker: initial; mask: initial; mask-type: initial; math-shift: initial; math-style: initial; max-block-size: initial; max-height: initial; max-inline-size: initial; max-width: initial; min-block-size: initial; min-height: initial; min-inline-size: initial; min-width: initial; mix-blend-mode: initial; object-fit: initial; object-position: initial; object-view-box: initial; offset: initial; opacity: initial; order: initial; orphans: initial; outline: initial; outline-offset: initial; overflow-anchor: initial; overflow-block: initial; overflow-clip-margin: initial; overflow-inline: initial; overflow-wrap: initial; overlay: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; overscroll-behavior: initial; padding-block: initial; padding: initial; padding-inline: initial; page: initial; page-margin-safety: initial; page-orientation: initial; paint-order: initial; perspective: initial; perspective-origin: initial; position-try: initial; position-visibility: initial; print-color-adjust: initial; quotes: initial; r: initial; reading-flow: initial; reading-order: initial; resize: initial; rotate: initial; ruby-align: initial; ruby-overhang: initial; ruby-position: initial; rule-overlap: initial; rx: initial; ry: initial; scale: initial; scroll-axis-lock: initial; scroll-behavior: initial; scroll-initial-target: initial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-inline: initial; scroll-marker-group: initial; scroll-padding-block: initial; scroll-padding: initial; scroll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop: initial; scroll-snap-type: initial; scroll-target-group: initial; scroll-timeline: initial; scrollbar-color: initial; scrollbar-gutter: initial; scrollbar-width: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; shape-rendering: initial; size: initial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-width: initial; tab-size: initial; table-layout: initial; text-align: initial; text-align-last: initial; text-anchor: initial; text-autospace: initial; text-box: initial; text-combine-upright: initial; text-decoration: initial; text-decoration-skip-ink: initial; text-emphasis: initial; text-emphasis-position: initial; text-fit: initial; text-indent: initial; text-justify: initial; text-overflow: initial; text-shadow: initial; text-transform: initial; text-underline-offset: initial; text-underline-position: initial; text-wrap: initial; timeline-scope: initial; timeline-trigger: initial; touch-action: initial; transform: initial; transform-box: initial; transform-origin: initial; transform-style: initial; transition: initial; translate: initial; trigger-scope: initial; user-select: initial; vector-effect: initial; vertical-align: initial; view-timeline: initial; view-transition-class: initial; view-transition-group: initial; view-transition-name: initial; view-transition-scope: initial; visibility: initial; border-spacing: initial; -webkit-box-align: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: initial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -webkit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: initial; -webkit-line-break: initial; -webkit-line-clamp: initial; -webkit-mask-box-image: initial; -webkit-rtl-ordering: initial; -webkit-ruby-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-combine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-fill-color: initial; -webkit-text-security: initial; -webkit-text-stroke: initial; -webkit-user-drag: initial; white-space-collapse: initial; widows: initial; width: initial; will-change: initial; window-drag: initial; word-break: initial; word-spacing: initial; x: initial; y: initial; inset: 0px; overflow: hidden; pointer-events: none; position: fixed; z-index: 2147483646;"></div><head>
+<base href="https://akizukidenshi.com/catalog/pages/koukoku.aspx"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri https://akizukidenshi.com; style-src https://akizukidenshi.com https://ajax.googleapis.com 'unsafe-inline'; img-src https://akizukidenshi.com data:; font-src https://akizukidenshi.com; form-action https://akizukidenshi.com; script-src 'none'; object-src 'none'">
+<meta charset="UTF-8">
+<title> 秋月電子通商-電子部品・ネット通販</title>
+
+
+
+<meta name="description" content="電子部品,通販,販売,半導体,IC,LED,マイコン,電子工作秋月電子通商 電子部品通信販売秋月電子通商 電子部品通信販売">
+<meta name="keywords" content="電子部品,通販,販売,小売,マイコン,基板,スイッチ,コネクタ,端子,電源,半導体,IC,LED,H8,PIC,Arduino,トランジスタ,電子工作,スイッチングACアダプタ">
+
+<meta name="wwwroot" content="">
+<meta name="rooturl" content="https://akizukidenshi.com">
+<meta name="viewport" content="width=1200">
+<link rel="stylesheet" type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/ui-lightness/jquery-ui.min.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/reset.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/base.css?t=20260422">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_icon_image.css">
+
+<link rel="stylesheet" type="text/css" href="/css/usr/firstview_header.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/base_form.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/base_misc.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/layout.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_common.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_customer.css?t=20260528">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_goods.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_order.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_misc.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_store.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_page_category.css">
+<link rel="stylesheet" type="text/css" href="/css/sys/block_page.css">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+		<link rel="stylesheet" type="text/css" href="/css/usr/base.css">
+<link rel="stylesheet" type="text/css" href="/css/usr/layout.css">
+<link rel="stylesheet" type="text/css" href="/css/usr/block.css?t=20260513">
+<link rel="stylesheet" type="text/css" href="/css/usr/user.css">
+<link rel="stylesheet" type="text/css" href="/css/usr/freepage.css">
+<link rel="stylesheet" type="text/css" href="/css/usr/goodsinfo_storehouse_bgc.css">
+
+
+
+
+
+
+<link rel="SHORTCUT ICON" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png">
+
+		
+	
+
+
+	
+
+
+<meta property="etm:device" content="desktop">
+<meta property="etm:page_type" content="">
+<meta property="etm:cart_item" content="[]">
+<meta property="etm:attr" content="{&quot;devicetype&quot;:&quot;P&quot;,&quot;login&quot;:&quot;0&quot;,&quot;agent&quot;:&quot;Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36&quot;,&quot;referer&quot;:&quot;&quot;,&quot;affiliate&quot;:&quot;&quot;,&quot;advt&quot;:&quot;&quot;,&quot;conversion&quot;:&quot;0&quot;}">
+
+
+
+
+
+
+
+
+
+</head>
+<body class="page-contentspages">
+<aside aria-label="ミラーの案内" style="position:relative;z-index:9999;padding:4px 12px;border-bottom:1px solid #d5dce5;background:#f5f8fc;color:#28384b;text-align:center;font:12px/1.6 sans-serif">閲覧用ミラー（カタログページ）｜<a href="https://akizukidenshi.com/catalog/pages/koukoku.aspx">秋月電子通商 公式ページ</a>｜注文・ログインは公式サイトで行われます。</aside>
+
+
+
+
+
+
+
+
+<div class="wrapper">
+	
+		
+		
+		
+		
+		
+			
+					   <header id="header" class="pane-header">
+      <div class="container">
+        <div class="header-left">
+          <div class="header-left-top">
+            <div class="header-logo"><a href="https://akizukidenshi.com/catalog/"><img src="/img/usr/common/pc/logo.png" srcset="/img/usr/common/pc/logo@2x.png 2x" alt="秋月電子通商"></a></div>
+            <div class="block-global-search">
+              <form name="frmSearch" method="get" action="/catalog/goods/search.aspx">
+                <input type="hidden" name="search">
+                <input class="block-global-search--keyword js-suggest-search" type="text" value="" tabindex="1" id="keyword" placeholder="キーワードから探す" title="キーワードから探す" name="keyword" data-suggest-submit="on" autocomplete="off">
+                <button class="block-global-search--submit" type="submit" tabindex="1" name="search" value="search">検索</button>
+              </form>
+            </div>
+          </div>
+          <div class="header-left-bot">
+            <nav class="header-nav-1">
+              <ul>
+                <li><a href="/catalog/pages/news.aspx">お知らせ</a></li>
+                <li><a href="/catalog/pages/furikomi.aspx">振込先</a></li>
+                <li><a href="/catalog/e/enewall_dT/">新商品一覧</a></li>
+                <li><a href="/catalog/r/">全ジャンル一覧</a></li>
+                <li><a href="/catalog/goods/search.aspx">詳細検索</a></li>
+                <li><a href="/catalog/quickorder/quickorder.aspx">一括注文</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="header-right">
+          <nav class="header-nav-2">
+            <ul>
+              <li><a href="/catalog/pages/koukoku.aspx"><img src="/img/usr/common/pc/gnav_catalog.png" srcset="/img/usr/common/pc/gnav_catalog@2x.png 2x" alt="カタログ・回路図集"></a></li>
+              <li><a href="/catalog/faq/faq.aspx"><img src="/img/usr/common/pc/gnav_contact.png" srcset="/img/usr/common/pc/gnav_contact@2x.png 2x" alt="ご質問・お問合せ"></a></li>
+              <li><a href="/catalog/customer/history.aspx"><img src="/img/usr/common/pc/gnav_history.png" srcset="/img/usr/common/pc/gnav_history@2x.png 2x" alt="注文履歴"></a></li>
+              <li><a href="/catalog/customer/menu.aspx"><img src="/img/usr/common/pc/gnav_login.png" srcset="/img/usr/common/pc/gnav_login@2x.png 2x" alt="ログイン・会員登録"></a></li>
+              <li><a href="/catalog/cart/cart.aspx"><img src="/img/usr/common/pc/gnav_cart.png" srcset="/img/usr/common/pc/gnav_cart@2x.png 2x" alt="買い物カゴ"><span class="block-headernav--cart-count js-cart-count" style="display: none;"></span></a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+					
+						
+					
+			
+		
+	
+	
+<div class="pane-contents">
+<div class="container">
+
+<div class="pane-left-menu"><div class="block-left-menu-wrapper">
+
+<div id="block_of_searchbox" class="block-search-box">
+<form action="/catalog/goods/search.aspx" method="get" name="frmSearch">
+
+
+
+		<div class="block-search-box--form">
+  <input type="hidden" name="search">
+  <input name="keyword" type="text" placeholder="キーワードから探す" class="block-search-box--keyword js-suggest-search" tabindex="1" value="" size="8" autocomplete="off" data-suggest-submit="on">
+  <div class="block-search-box--btns">
+    <button type="submit" name="search" value="search" class="block-search-box--search-submit">検索</button>
+    <div class="block-search-box--code"><a href="/catalog/quickorder/quickorder.aspx">販売コード一括入力</a></div>
+  </div>
+</div>
+
+
+
+</form>
+</div>
+<div id="block_of_genretree" class="block-genre-tree">
+<div class="pane-block--title block-genre-tree--header"><a href="/catalog/r/">全ジャンル一覧</a></div>
+<ul class="block-genre-tree--items block-genre-tree--level1">
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/goods/search.aspx?keyword=&amp;min_price=1&amp;search=%E6%A4%9C%E7%B4%A2%E3%81%99%E3%82%8B"><span>ベストセラーパーツ</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rkit/"><span>組立キット(モジュール)</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rdisp/"><span>ディスプレイ・表示器</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rcamera/"><span>カメラ</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rkosaku/"><span>電子工作便利商品</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rbatt/"><span>電池一般</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rparts/"><span>パーツ一般</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rcar/"><span>カー用品</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rsensor/"><span>センサー一般</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rsbcomp1/"><span>シングルボードコンピューター</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rmicon/"><span>マイコン関連</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rmicon2/"><span>フィジカルコンピューティング</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rsemi/"><span>半導体(モジュール)</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rpower/"><span>電源一般</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rcomp/"><span>測定器・計測器関連</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rrf/"><span>無線、高周波関連商品</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rled/"><span>LED(発光ダイオード)</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/ropto/"><span>発光・受光デバイス関連</span></a>
+
+	
+	</li>
+
+	<li class="block-genre-tree--item">
+
+
+	<a href="/catalog/r/rai/"><span>AI(人工知能)</span></a>
+
+	
+	</li>
+
+</ul>
+
+
+</div>
+<div id="block_of_categorytree" class="block-category-tree">
+<div class="pane-block--title block-category-tree--header"><a href="/catalog/c/">仕様カテゴリーから探す</a></div>
+
+<ul class="block-category-tree--items block-category-tree--level-1">
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cic/"><span>半導体</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cpassive/"><span>受動部品</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ccparts/"><span>制御部品・駆動部品</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ccable/"><span>ケーブル・コネクター</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ccasecrew/"><span>ケース・ネジ・固定具</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cmeasulog/"><span>計測器・センサー・ロガー</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/copt/"><span>オプトエレクトロニクス</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cdevelopm/"><span>開発ツール・ボード</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ckit/"><span>キット一般</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cpower/"><span>電源・トランス</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ccomwire/"><span>通信・無線モジュール・アンテナ</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ctools/"><span>工具・工作用品</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cboards/"><span>基板・ブレッドボード・ラグ板</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cpackage/"><span>包装・梱包</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/ccamera/"><span>カメラ</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cmedia/"><span>書籍・メディア</span></a>
+	
+
+	
+	
+	</li>
+
+	<li class="block-category-tree--item">
+
+
+	
+		<a href="/catalog/c/cgeneralg/"><span>バラエティグッズ</span></a>
+	
+
+	
+	
+	</li>
+
+</ul>
+
+
+</div>
+<div id="block_of_leftmenu_top" class="block-left-menu-top">
+
+
+		          <div id="block_of_leftmenu_top" class="block-left-menu-top">
+            <div class="pane-block--title block-genre-tree--header"><a href="/catalog/e/enewall_dT/">新商品一覧</a></div>
+            <div class="block-left-menu-new_goods">
+
+              <div class="block-left-menu-new-goods-item bg-pink">
+                <a href="/catalog/r/rboard/"><img src="/img/contents/boardlogo4.jpg" alt=""></a>
+                <div class="txt">
+                  <a href="/catalog/r/rboard/">基板全ｶﾀﾛｸﾞ</a> <a href="/catalog/r/rsingle">片面</a> <a href="/catalog/r/rdouble">両面</a> <a href="/catalog/r/rboard6/">変換</a> <br>
+                  <a href="/catalog/r/rhalfpcb">ﾊｰﾌﾋﾟｯﾁ</a> <a href="/catalog/r/rbread">ﾌﾞﾚｯﾄﾎﾞｰﾄﾞ</a> <a href="/catalog/goods/search.aspx?search=x&amp;keyword=%E5%A4%89%E6%8F%9B%E5%9F%BA%E6%9D%BF&amp;search=search">SMD基板</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+
+</div>
+<div id="block_of_leftmenu_middle" class="block-left-menu-middle">
+
+
+		<div id="block_of_leftmenu_middle" class="block-left-menu-middle">
+  <div class="pane-block--title block-genre-tree--header">新着情報</div>
+  <div class="block-left-menu-new_info">
+    <ul>
+      <li><a href="/catalog/g/g110528/" target="_top">ローノイズトランジスタ 2SC2240 大量在庫しています!</a></li>
+      <li><a href="/catalog/g/g103142/" target="_top">ATmega328P 大量入荷しました!</a></li>
+      <li><a href="/catalog/g/g108461/" target="_top">FT234X変換モジュール、再入荷しました!</a></li>
+      <li><a href="/catalog/g/g114839/" target="_top">RaspberryPi4 2GB再入荷しました!</a></li>
+      <li><a href="/catalog/g/g112193/" target="_top">ﾌｫﾄｶﾌﾟﾗ ﾌｫﾄﾘﾚｰ TLP592A(F)値下げしました!100→80円!</a></li>
+
+    </ul>
+  </div>
+</div>
+
+
+</div>
+
+
+
+</div></div>
+
+<main class="pane-main">
+
+
+
+<h2>カタログPDF</h2>
+
+画像またはリンクをクリックすると新しいタブ（またはウインドウ）が開きます。<br>
+<table>
+
+    <tbody><tr>
+        <td>
+            <span style="font-size:120%"><strong>カテゴリ毎の商品カタログPDF</strong></span><br>
+            <span style="font-size:80%">商品カテゴリ毎の電子カタログです。</span><br>
+            以下の各カテゴリ名のリンクをクリックしてご覧くださいませ。
+        </td>
+        <td>
+        </td>
+    </tr>
+</tbody></table>
+
+<table style="text-align:center">
+    <tbody><tr>
+        <td>
+            <a href="/pdf/category/kit.pdf" target="_blank" title="組み立てキット">組み立てキット</a>
+        </td>
+        <td>
+            <a href="/pdf/category/batt.pdf" target="_blank" title="電池一般">電池一般</a>
+        </td>
+        <td>
+            <a href="/pdf/category/power.pdf" target="_blank" title="電源一般">電源一般</a>
+        </td>
+        <td>
+            <a href="/pdf/category/parts.pdf" target="_blank" title="パーツ一般">パーツ一般</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <a href="/pdf/category/sensor.pdf" target="_blank" title="センサ一般">センサ一般</a>
+        </td>
+        <td>
+            <a href="/pdf/category/micon.pdf" target="_blank" title="マイコン関連">マイコン関連</a>
+        </td>
+        <td>
+            <a href="/pdf/category/semi.pdf" target="_blank" title="半導体">半導体</a>
+        </td>
+        <td>
+            <a href="/pdf/category/led.pdf" target="_blank" title="LED（発光ダイオード）">LED（発光ダイオード）</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <a href="/pdf/category/opto.pdf" target="_blank" title="発光・受光デバイス関連">発光・受光デバイス関連</a>　
+        </td>
+        <td>
+            <a href="/pdf/category/disp.pdf" target="_blank" title="ディスプレイ関連">ディスプレイ関連</a>　
+        </td>
+        <td>
+            <a href="/pdf/category/rf.pdf" target="_blank" title="無線・高周波関連">無線・高周波関連</a>　
+        </td>
+        <td>
+            <a href="/pdf/category/comp.pdf" target="_blank" title="測定器・計測器関連">測定器・計測器関連</a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+
+        </td>
+        <td>
+            <a href="/pdf/category/camera.pdf" target="_blank" title="カメラ">カメラ</a>
+        </td>
+        <td>
+
+        </td>
+        <td>
+
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <a href="/pdf/category/kosaku.pdf" target="_blank" title="電子工作便利商品">電子工作便利商品</a>
+        </td>
+        <td>
+
+        </td>
+        <td>
+            
+        </td>
+        <td>
+            
+        </td>
+    </tr>
+</tbody></table>
+
+<h2>カタログ、回路図集、リンク</h2>
+<a href="/download/koukoku.pdf" target="_blank">トランジスタ技術広告(毎月10日頃更新、PDF、約3MB)</a><br><br>
+<a href="/catalog/e/etragi">トランジスタ技術広告掲載商品一覧</a><br><br>
+<a href="/download/koukoku2.pdf" target="_blank">かわらばん(毎月1日頃更新、PDF、約6MB)</a><br><br>
+<a href="/img/contents/news/pn_renumber_list_20230126.pdf" target="_blank">旧サイトの通販コードを変更した商品一覧(PDF、約148kB)</a><br><br>
+<a href="/catalog/pages/kairo.aspx">キット取扱説明書回路図集(Web版)</a><br><br>
+<a href="/catalog/pages/led-r-calc.aspx" target="_blank">LEDの抵抗値計算</a><br><br>
+<a href="/catalog/pages/reg-calc.aspx" target="_blank">抵抗のカラーコード計算機</a><br><br>
+<a href="/catalog/pages/capnavi.aspx">コンデンサー容量別検索コーナー</a><br><br>
+<a href="/catalog/pages/board6.aspx">ICピッチ変換基板一覧表</a><br><br>
+<a href="/catalog/pages/down.aspx">旧サイトのダウンロードコーナー</a><br><br><br>
+<br>
+<big><a href="/catalog/pages/parts99.aspx">商品のリクエスト(Googleフォーム)</a><br></big>
+
+</main>
+</div>
+</div>
+
+
+	
+			
+		<footer class="pane-footer">
+			<div class="container">
+				<p id="footer_pagetop" class="block-page-top" style="display: none;"><a href="#header"></a></p>
+				
+				
+					
+							        <div id="footernav" class="block-footernav">
+          <ul class="block-footernav--item-list">
+            <li><a href="/catalog/">トップページ</a></li>
+            <li><a href="/catalog/e/enewall_dT/">新商品一覧</a></li>
+            <li><a href="/catalog/pages/terms_of_service.aspx">利用規約</a></li>
+            <li><a href="/catalog/pages/privacypolicy.aspx">個人情報保護方針</a></li>
+            <li><a href="/catalog/pages/buy.aspx">注文方法</a></li>
+            <li><a href="/catalog/pages/tokusho.aspx">特定商取法に基づく表示</a></li>
+            <li><a href="/catalog/pages/campany.aspx">会社案内</a></li>
+            <li><a href="/catalog/pages/parts99.aspx">リクエストコーナー</a></li>
+            <li><a href="/catalog/default.aspx?ismodesmartphone=on">スマホサイト</a></li>
+
+
+
+
+
+          </ul>
+        </div>
+        <div class="block-footer-logo"><a href="/catalog/default.aspx"><img src="/img/usr/common/pc/logo_footer.png" srcset="/img/usr/common/pc/logo_footer@2x.png 2x" alt="秋月電子通商"></a></div>
+        <p id="copyright" class="block-copyright">copyright © 2002-2024 秋月電子通商 AKIZUKI DENSHI TSUSHO CO.,LTD. 登録番号:T8010901000370</p>
+					
+				
+			</div>
+		</footer>
+	
+</div>
+
+
+	
+
+
+
+</body></html>
