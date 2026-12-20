@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none';">
+<title>Local catalog archive export</title>
+<h1>Local catalog archive export</h1>
+<p>Temporary export utility. Data stays in this browser and is only saved as a local file.</p>
+<label for="snapshot">Snapshot data</label><textarea id="snapshot" autocomplete="off" rows="8" cols="60"></textarea>
+<button id="download" type="button">Download archive data</button><output id="status"></output>
+<script>
+const source=document.getElementById('snapshot'),status=document.getElementById('status');
+document.getElementById('download').addEventListener('click',()=>{
+  const text=source.value;
+  if(!text){status.textContent='No snapshot data.';return}
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+  a.download='akizuki-public-catalog-snapshots.json';
+  a.click();
+  source.value='';
+  status.textContent='Local file prepared: '+text.length+' characters.';
+  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+});
+</script></html>
